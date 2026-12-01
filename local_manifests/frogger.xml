@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Nothing Phone (4a) "frogger" local manifest (Starlight142 forks).
+  Available branches on every repo below:
+    - evox-a16 : Evolution X Android 16 (a16 + cherry-picked a17 display/camera fixes + SushuCat maintainer)
+    - a16      : Clean Android 16 / LineageOS 23.2 base (best starting point for other A16 ROMs)
+    - a17      : Upstream FroggerSpace Android 17 / LineageOS 24.0
+-->
+<manifest>
+    <remote name="starlight" fetch="https://github.com/Starlight142/" />
+
+    <!-- Device, kernel, hardware and vendor trees for Nothing Phone (4a) "frogger" -->
+    <project path="device/nothing/frogger"            name="android_device_nothing_frogger"            remote="starlight" revision="evox-a16" />
+    <project path="kernel/nothing/sm7635"             name="android_kernel_nothing_sm7635"             remote="starlight" revision="evox-a16" />
+    <project path="kernel/nothing/sm7635-modules"     name="android_kernel_nothing_sm7635-modules"     remote="starlight" revision="evox-a16" />
+    <project path="vendor/nothing/frogger"            name="proprietary_vendor_nothing_frogger"        remote="starlight" revision="evox-a16" />
+    <project path="hardware/nothing"                  name="android_hardware_nothing"                  remote="starlight" revision="evox-a16" />
+    <project path="kernel/nothing/sm7635-devicetrees" name="android_kernel_nothing_sm7635-devicetrees" remote="starlight" revision="evox-a16" />
+</manifest>
